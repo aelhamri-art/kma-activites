@@ -1,0 +1,1 @@
+{"name":"agence","private":true,"scripts":{"build":"next build --webpack","start":"next start -H 0.0.0.0","dev":"next dev","test":"tsc --noEmit"},"dependencies":{"next":"16.5.3","react":"^19.2.0","react-dom":"^19.2.0","gsap":"^3.13.0","postgres":"^3.4.7"},"devDependencies":{"@types/react":"^19","@types/node":"^22","typescript":"^5.9"}}
