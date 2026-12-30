@@ -1,3 +1,12 @@
-# kma-activites
+# KMA Activités
+Site Next.js, trois métiers, configurateur multi-parcours, simulation de continuité et démonstration de suivi. Les exemples et les visuels sont illustratifs. Les prestations sont confirmées au cas par cas.
+   
+## Développement
+npm ci
+npm run build
+npm start
 
-Node 24. npm ci puis npm run dev. Production : npm run build puis npm start. Appliquer schema.sql sur une base PostgreSQL dédiée, définir DATABASE_URL et ADMIN_TOKEN dans Render. GET /api/demandes requiert Authorization Bearer avec ADMIN_TOKEN. Les demandes sont indisponibles sans base. Avant ouverture, compléter les mentions légales et les informations de confidentialité.
+## Production
+Render, avec PostgreSQL. Variables secrètes : DATABASE_URL, ADMIN_TOKEN. Sans connexion à la base, les formulaires retournent une erreur (aucune confirmation fictive). L'accès aux demandes est protégé par le jeton administrateur à /admin.
+   
+Les activités de sécurité privée sont exclues. Le site reste non indexable avant validation de l'entité, des mentions légales et des règles de confidentialité.
